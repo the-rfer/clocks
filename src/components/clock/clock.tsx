@@ -23,7 +23,7 @@ const clockVariants = cva(
 
 export function Clock({ time = [0, 0], name = 'hour' }) {
     return (
-        <div className='relative bg-secondary/30 shadow border-2 border-muted-foreground/20 rounded-full w-12 h-12'>
+        <div className='relative bg-secondary/30 shadow border-2 border-muted-foreground/20 rounded-full w-8 sm:w-10 xl:w-12 h-8 sm:h-10 xl:h-12'>
             {time.map((angle, index) => (
                 <Hands
                     key={`${name}-hand-${index}`}

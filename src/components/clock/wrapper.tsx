@@ -292,7 +292,7 @@ export default function ClockWrapper() {
     }, []);
 
     return (
-        <div className='flex'>
+        <div className='flex xl:flex-row flex-col space-y-4 xl:space-y-0'>
             {/* Hours */}
             <div className='flex gap-2 mx-6'>
                 <Display>

@@ -1,7 +1,5 @@
 # 🕒 Clocks
 
-### Screenshot
-
 ![Clocks Screenshot](./public/landing.png)
 
 ---
