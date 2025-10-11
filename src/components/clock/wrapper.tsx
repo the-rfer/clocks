@@ -300,7 +300,7 @@ export default function ClockWrapper() {
                         <Clock
                             key={i}
                             time={digits[time[0] as keyof typeof digits][i]}
-                            name='hour'
+                            name='hours'
                         />
                     ))}
                 </Display>
@@ -322,7 +322,7 @@ export default function ClockWrapper() {
                         <Clock
                             key={i}
                             time={digits[time[2] as keyof typeof digits][i]}
-                            name='hour'
+                            name='minutes'
                         />
                     ))}
                 </Display>
@@ -331,7 +331,7 @@ export default function ClockWrapper() {
                         <Clock
                             key={i}
                             time={digits[time[3] as keyof typeof digits][i]}
-                            name='hour'
+                            name='minute'
                         />
                     ))}
                 </Display>
@@ -344,7 +344,7 @@ export default function ClockWrapper() {
                         <Clock
                             key={i}
                             time={digits[time[4] as keyof typeof digits][i]}
-                            name='hour'
+                            name='seconds'
                         />
                     ))}
                 </Display>
@@ -353,7 +353,7 @@ export default function ClockWrapper() {
                         <Clock
                             key={i}
                             time={digits[time[5] as keyof typeof digits][i]}
-                            name='hour'
+                            name='second'
                         />
                     ))}
                 </Display>
