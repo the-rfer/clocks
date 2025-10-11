@@ -2,7 +2,7 @@
 
 ### Screenshot
 
-![Clocks Screenshot](/landing.png)
+![Clocks Screenshot](./public/landing.png)
 
 ---
 
@@ -15,7 +15,7 @@ This project is inspired by the amazing creation by **u/EntropyReversed**, which
 
 ## 🚀 Live Demo
 
-Check out the live demo here: [Live Demo](https://clocks.vercel.app)
+Check out the live demo here: [Live Demo](https://clocks-ochre-xi.vercel.app/)
 
 ---
 
@@ -52,4 +52,4 @@ http://localhost:3000
 
 ## ⭐ Reminder
 
-If you enjoyed this project, please consider leaving a **⭐ star** on the repository — it helps a lot!
+If you enjoyed this, please consider leaving a **⭐ star** on the repository.
