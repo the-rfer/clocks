@@ -40,9 +40,6 @@ export function ModeToggle() {
                 <DropdownMenuItem onClick={() => setTheme('light')}>
                     Bold Tech
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setTheme('test')}>
-                    Dark Matter
-                </DropdownMenuItem>
                 <DropdownMenuItem onClick={() => setTheme('neo-brutalism')}>
                     Neo Brutalism
                 </DropdownMenuItem>
@@ -59,9 +56,6 @@ export function ModeToggle() {
                 </DropdownMenuItem>
                 <DropdownMenuItem onClick={() => setTheme('dark')}>
                     Bold Tech
-                </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setTheme('test-dark')}>
-                    Dark Matter
                 </DropdownMenuItem>
                 <DropdownMenuItem
                     onClick={() => setTheme('neo-brutalism-dark')}

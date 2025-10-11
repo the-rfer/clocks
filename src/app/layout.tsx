@@ -35,8 +35,6 @@ export default function RootLayout({
                     themes={[
                         'light',
                         'dark',
-                        'test',
-                        'test-dark',
                         'claude',
                         'claude-dark',
                         'graphite',
