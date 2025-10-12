@@ -34,10 +34,10 @@ export function ModeToggle() {
                 <DropdownMenuItem onClick={() => setTheme('claude')}>
                     Claude
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setTheme('graphite')}>
+                <DropdownMenuItem onClick={() => setTheme('light')}>
                     Graphite
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setTheme('light')}>
+                <DropdownMenuItem onClick={() => setTheme('bold-tech')}>
                     Bold Tech
                 </DropdownMenuItem>
                 <DropdownMenuItem onClick={() => setTheme('neo-brutalism')}>
@@ -51,10 +51,10 @@ export function ModeToggle() {
                 <DropdownMenuItem onClick={() => setTheme('claude-dark')}>
                     Claude
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setTheme('graphite-dark')}>
+                <DropdownMenuItem onClick={() => setTheme('dark')}>
                     Graphite
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setTheme('dark')}>
+                <DropdownMenuItem onClick={() => setTheme('bold-tech-dark')}>
                     Bold Tech
                 </DropdownMenuItem>
                 <DropdownMenuItem

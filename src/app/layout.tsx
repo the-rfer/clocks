@@ -37,8 +37,8 @@ export default function RootLayout({
                         'dark',
                         'claude',
                         'claude-dark',
-                        'graphite',
-                        'graphite-dark',
+                        'bold-tech',
+                        'bold-tech-dark',
                         'neo-brutalism',
                         'neo-brutalism-dark',
                     ]}
