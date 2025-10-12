@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
     title: 'Clocks',
     description:
-        'Clocks made of clocks - Created by Rúben Fernandes, inspired by EntropyReversed',
+        'Clock made of clocks - Created by Rúben Fernandes, inspired by EntropyReversed',
 };
 
 export default function RootLayout({
